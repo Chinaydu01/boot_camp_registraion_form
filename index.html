@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tech Bootcamp Registration</title>
+  </head>
+  <body>
+    <header>
+      <h1>Tech Bootcamp Registration</h1>
+      <p>
+        Join our immersive tech bootcamp and take your skills to the next level!
+      </p>
+    </header>
+    <hr />
+    <main>
+      <h2>Application Form</h2>
+      <p>
+        Please fill out all required fields (*) to complete your registration.
+      </p>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Personal Information</legend>
+          <label for="firstname">First Name: *</label>
+          <input
+            type="text"
+            id="firstname"
+            name="firstname"
+            placeholder="Enter your first name"
+            required
+          /><br /><br />
+          <label for="lastname">Last Name: *</label>
+          <input
+            type="text"
+            id="lastname"
+            name="lastname"
+            placeholder="Enter your last name"
+            required
+          /><br /><br />
+          <label for="email">Email Address: *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="youremail@example.com"
+            required
+          /><br /><br />
+          <label for="password">Create Password: *</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            minlength="8"
+            placeholder="Minimum 8 characters"
+            required
+          /><br /><br />
+        </fieldset>
+        <br />
+        <fieldset>
+          <legend>Contact Details</legend>
+          <label for="phone">Phone Number: *</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="(123) 456-7890"
+            required
+          /><br /><br />
+          <label for="address">Street Address: *</label>
+          <input
+            type="text"
+            id="address"
+            name="address"
+            placeholder="123 Main Street"
+            required
+          /><br /><br />
+          <label for="state">State/Region: *</label>
+          <input
+            type="text"
+            id="state"
+            name="state"
+            placeholder="Enter your state/region"
+            required
+          /><br /><br />
+          <label for="zip">ZIP/Postal Code: *</label>
+          <input
+            type="text"
+            id="zip"
+            name="zip"
+            placeholder="12345"
+            required
+          /><br /><br />
+          <label for="portfolio">Portfolio/GitHub URL: </label>
+          <input
+            type="url"
+            id="portfolio"
+            name="portfolio"
+            placeholder="https://github.com/yourusername"
+          /><br /><br />
+        </fieldset>
+        <br />
+        <fieldset>
+          <legend>Program Selection</legend>
+          <label for="program">Choose a Program: *</label>
+          <select name="program" id="program" required>
+            <option value="">--Choose a program--</option>
+            <optgroup label="Web-Development">
+              <option value="frontend">Frontend</option>
+              <option value="backend">BackEnd</option>
+              <option value="fullstack">Full-Stack</option>
+            </optgroup>
+            <optgroup label="Mobile Web-Development">
+              <option value="ios">iOS Development</option>
+              <option value="andriod">Andriod Development</option>
+            </optgroup>
+            <optgroup label="Other">
+              <option value="datascience">Data Science</option>
+              <option value="cybersecurity">Cyber Security</option>
+            </optgroup>
+          </select>
+          <br /><br />
+          <label for="duration">Program Duration: *</label>
+          <select name="duration" id="duration" required>
+            <option value="">--Select duration--</option>
+            <option value="3months">3 Months (Part-time)</option>
+            <option value="6months">6 Months (Part-time)</option>
+            <option value="12months">12 Months (Full-time)</option>
+          </select>
+          <br /><br />
+          <label for="start-date">Preferred Start Date: *</label>
+          <input
+            type="date"
+            id="start-date"
+            name="start-date"
+            min="2025-10-01"
+            required
+          />
+          <br /><br />
+        </fieldset>
+        <br />
+        <fieldset>
+          <legend>Techincal Background</legend>
+          <p>Expirence Level: *</p>
+          <input
+            type="radio"
+            id="beginner"
+            name="experience"
+            value="beginner"
+            required
+          />
+          <label for="beginner">Beginner (No coding experience)</label><br />
+
+          <input type="radio" id="some-exp" name="experience" value="some" />
+          <label for="some-exp">Some Experience (Hobby projects)</label><br />
+
+          <input
+            type="radio"
+            id="intermediate"
+            name="experience"
+            value="intermediate"
+          />
+          <label for="intermediate">Intermediate (Freelance work)</label><br />
+
+          <input
+            type="radio"
+            id="advanced"
+            name="experience"
+            value="advanced"
+          />
+          <label for="advanced">Advanced (Professional developer)</label>
+          <br /><br />
+
+          <p>Current Skills (Select all that apply):</p>
+          <input type="checkbox" id="html" name="skills" value="html" />
+          <label for="html">HTML</label><br />
+
+          <input type="checkbox" id="css" name="skills" value="css" />
+          <label for="css">CSS</label><br />
+
+          <input
+            type="checkbox"
+            id="javascript"
+            name="skills"
+            value="javascript"
+          />
+          <label for="javascript">JavaScript</label><br />
+
+          <input type="checkbox" id="python" name="skills" value="python" />
+          <label for="python">Python</label><br />
+
+          <input type="checkbox" id="react" name="skills" value="react" />
+          <label for="react">React</label><br />
+
+          <input type="checkbox" id="git" name="skills" value="git" />
+          <label for="git">Git/GitHub</label><br />
+
+          <input type="checkbox" id="no-skills" name="skills" value="none" />
+          <label for="no-skills">None yet (Complete beginner)</label>
+          <br /><br />
+        </fieldset>
+        <br />
+        <fieldset>
+          <legend>Schedule Preferences</legend>
+
+          <label for="birthdate">Date of Birth: *</label>
+          <input
+            type="date"
+            id="birthdate"
+            name="birthdate"
+            min="1950-01-01"
+            max="2010-12-31"
+            required
+          />
+          <br /><br />
+
+          <p>Preferred Learning Schedule: *</p>
+          <input
+            type="radio"
+            id="weekday-morning"
+            name="schedule"
+            value="weekday-morning"
+            required
+          />
+          <label for="weekday-morning">Weekday Mornings (9am - 12pm)</label
+          ><br />
+
+          <input
+            type="radio"
+            id="weekday-evening"
+            name="schedule"
+            value="weekday-evening"
+          />
+          <label for="weekday-evening">Weekday Evenings (6pm - 9pm)</label
+          ><br />
+
+          <input type="radio" id="weekend" name="schedule" value="weekend" />
+          <label for="weekend">Weekends (Saturday & Sunday)</label><br />
+
+          <input type="radio" id="flexible" name="schedule" value="flexible" />
+          <label for="flexible">Flexible (Self-paced online)</label>
+          <br /><br />
+
+          <label for="hours-per-week">Hours per week you can commit: *</label>
+          <input
+            type="number"
+            id="hours-per-week"
+            name="hours-per-week"
+            min="5"
+            max="40"
+            value="10"
+            required
+          />
+          <span>hours</span>
+          <br /><br />
+
+          <label for="preferred-start-time"
+            >If attending live classes, preferred start time:</label
+          >
+          <input
+            type="time"
+            id="preferred-start-time"
+            name="preferred-start-time"
+            min="08:00"
+            max="20:00"
+          />
+          <br /><br />
+        </fieldset>
+        <br />
+        <fieldset>
+          <legend>Payment Information</legend>
+
+          <p>Payment Plan: *</p>
+          <input
+            type="radio"
+            id="full-payment"
+            name="payment"
+            value="full"
+            required
+          />
+          <label for="full-payment">Full Payment (10% discount)</label><br />
+
+          <input type="radio" id="monthly" name="payment" value="monthly" />
+          <label for="monthly">Monthly Installments</label><br />
+
+          <input
+            type="radio"
+            id="scholarship"
+            name="payment"
+            value="scholarship"
+          />
+          <label for="scholarship">Scholarship Application</label>
+          <br /><br />
+
+          <label for="budget"
+            >Monthly Budget (if installments): ₦5000 - ₦20000</label
+          ><br />
+          <input
+            type="range"
+            id="budget"
+            name="budget"
+            min="500"
+            max="2000"
+            step="100"
+            value="1000"
+          />
+          <span>₦100000</span>
+          <br /><br />
+
+          <p>How did you hear about us?</p>
+          <input type="checkbox" id="google" name="source" value="google" />
+          <label for="google">Google Search</label><br />
+
+          <input type="checkbox" id="social" name="source" value="social" />
+          <label for="social">Social Media</label><br />
+
+          <input type="checkbox" id="friend" name="source" value="friend" />
+          <label for="friend">Friend Referral</label><br />
+
+          <input type="checkbox" id="ad" name="source" value="ad" />
+          <label for="ad">Online Advertisement</label><br />
+
+          <input
+            type="checkbox"
+            id="other-source"
+            name="source"
+            value="other"
+          />
+          <label for="other-source">Other</label>
+          <br /><br />
+
+          <label for="referral-code">Referral Code (if any):</label>
+          <input
+            type="text"
+            id="referral-code"
+            name="referral-code"
+            placeholder="Enter referral code"
+          />
+          <br /><br />
+        </fieldset>
+        <br />
+        <fieldset>
+          <legend>Additional Information</legend>
+
+          <label for="motivation"
+            >Why do you want to join this bootcamp? *</label
+          ><br />
+          <textarea
+            id="motivation"
+            name="motivation"
+            rows="6"
+            cols="50"
+            placeholder="Tell us about your goals, motivation, and what you hope to achieve..."
+            minlength="50"
+            maxlength="500"
+            required
+          ></textarea>
+          <br /><em>Minimum 50 characters, maximum 500 characters</em>
+          <br /><br />
+
+          <label for="goals">Career Goals:</label><br />
+          <textarea
+            id="goals"
+            name="goals"
+            rows="4"
+            cols="50"
+            placeholder="What are your career aspirations after completing the bootcamp?"
+          ></textarea>
+          <br /><br />
+
+          <label for="resume">Upload Resume/CV: *</label>
+          <input
+            type="file"
+            id="resume"
+            name="resume"
+            accept=".pdf,.doc,.docx"
+            required
+          />
+          <br /><em>Accepted formats: PDF, DOC, DOCX</em> <br /><br />
+
+          <label for="portfolio-files"
+            >Upload Portfolio/Project Files (optional):</label
+          >
+          <input
+            type="file"
+            id="portfolio-files"
+            name="portfolio-files"
+            accept="image/*,.pdf,.zip"
+            multiple
+          />
+          <br /><em>You can select multiple files</em> <br /><br />
+
+          <label for="special-needs"
+            >Special Requirements or Accommodations:</label
+          ><br />
+          <textarea
+            id="special-needs"
+            name="special-needs"
+            rows="3"
+            cols="50"
+            placeholder="Let us know if you need any special accommodations..."
+          ></textarea>
+          <br /><br />
+        </fieldset>
+        <br />
+        <fieldset>
+          <legend>Terms & Conditions</legend>
+
+          <input type="checkbox" id="terms" name="terms" required />
+          <label for="terms">
+            I agree to the
+            <a href="#" target="_blank">Terms and Conditions</a> *
+          </label>
+          <br /><br />
+
+          <input type="checkbox" id="privacy" name="privacy" required />
+          <label for="privacy">
+            I have read and accept the
+            <a href="#" target="_blank">Privacy Policy</a> *
+          </label>
+          <br /><br />
+
+          <input type="checkbox" id="marketing" name="marketing" />
+          <label for="marketing">
+            I agree to receive marketing emails and updates about new programs
+          </label>
+          <br /><br />
+
+          <input type="checkbox" id="newsletter" name="newsletter" />
+          <label for="newsletter"> Subscribe to weekly tech newsletter </label>
+          <br /><br />
+        </fieldset>
+
+        <br />
+
+        <!-- Hidden fields for tracking -->
+        <input type="hidden" name="form-version" value="2024-v1" />
+        <input type="hidden" name="submission-date" value="2024-10-18" />
+
+        <fieldset>
+          <legend>Submit Application</legend>
+
+          <p>Please review all information before submitting.</p>
+
+          <button type="submit">✓ Submit Application</button>
+          <button type="reset">✗ Clear Form</button>
+
+          <br /><br />
+          <p><em>All fields marked with * are required</em></p>
+        </fieldset>
+      </form>
+    </main>
+    <hr />
+
+    <footer>
+      <h3>Need Help?</h3>
+      <p>
+        If you have any questions about the registration process, please contact
+        us:
+      </p>
+      <ul>
+        <li>
+          Email:
+          <a href="mailto:admissions@techbootcamp.com"
+            >admissions@techbootcamp.com</a
+          >
+        </li>
+        <li>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></li>
+        <li>Live Chat: Available Mon-Fri, 9am-6pm</li>
+      </ul>
+
+      <p>&copy; 2025 Tech Bootcamp. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
